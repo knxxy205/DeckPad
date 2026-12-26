@@ -1,8 +1,7 @@
 <p align="center"><img src="images/hero-id.png" alt="DeckPad di Mac, dengan halaman Deck dan Agent di HP"></p>
 
 <p align="center">
-<a href="../../releases/latest"><img alt="Versi terbaru" src="https://img.shields.io/github/v/release/knxxy205/DeckPad?label=versi&color=FF684D"></a>
-<a href="../../releases"><img alt="Jumlah download" src="https://img.shields.io/github/downloads/knxxy205/DeckPad/total?label=download&color=FF684D"></a>
+<a href="../../releases/latest"><img alt="Versi terbaru" src="https://img.shields.io/badge/versi-0.4.0-FF684D"></a>
 <img alt="Jalan di macOS, Windows, Android, iOS" src="https://img.shields.io/badge/jalan%20di-macOS%20%7C%20Windows%20%7C%20Android%20%7C%20iOS-24262D">
 <a href="LICENSE.md"><img alt="Gratis dipakai" src="https://img.shields.io/badge/lisensi-gratis%20dipakai-24262D"></a>
 </p>

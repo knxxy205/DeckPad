@@ -1,8 +1,7 @@
 <p align="center"><img src="images/hero-en.png" alt="DeckPad on a Mac, with the Deck and Agents pages on a phone"></p>
 
 <p align="center">
-<a href="../../releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/knxxy205/DeckPad?label=version&color=FF684D"></a>
-<a href="../../releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/knxxy205/DeckPad/total?label=downloads&color=FF684D"></a>
+<a href="../../releases/latest"><img alt="Latest version" src="https://img.shields.io/badge/version-0.4.0-FF684D"></a>
 <img alt="Runs on macOS, Windows, Android, iOS" src="https://img.shields.io/badge/runs%20on-macOS%20%7C%20Windows%20%7C%20Android%20%7C%20iOS-24262D">
 <a href="LICENSE.md"><img alt="Free to use" src="https://img.shields.io/badge/license-free%20to%20use-24262D"></a>
 </p>
