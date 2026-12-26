@@ -1,0 +1,36 @@
+name: Ada masalah · Something is wrong
+description: Lapor bug di DeckPad · Report a bug
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Jangan sertakan PIN, kode QR, token, atau tangkapan layar pribadi. · Leave out PINs, QR codes, tokens and private screenshots."
+  - type: textarea
+    id: what
+    attributes:
+      label: Apa yang terjadi, dan apa langkahnya? · What happened, and how?
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: Komputer · Computer
+      placeholder: MacBook Air M2, macOS 15.5 / Windows 11 23H2
+    validations:
+      required: true
+  - type: input
+    id: phone
+    attributes:
+      label: HP · Phone
+      placeholder: Android 14 / iPhone 13, iOS 18
+  - type: dropdown
+    id: link
+    attributes:
+      label: Tersambung lewat · Connected by
+      options: [Wi-Fi, USB, LAN, Belum bisa tersambung · Not connected]
+  - type: textarea
+    id: report
+    attributes:
+      label: Laporan beta · Beta report
+      description: "Pengaturan → Tentang → Laporan beta · Settings → About → Beta report"
+      render: text

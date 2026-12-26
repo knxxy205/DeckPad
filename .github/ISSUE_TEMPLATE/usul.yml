@@ -1,0 +1,10 @@
+name: Usul fitur · Suggest a feature
+description: Yang lo pengen ada di DeckPad · What you would like in DeckPad
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: Mau dipakai buat apa? · What would you use it for?
+    validations:
+      required: true
