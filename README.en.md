@@ -8,7 +8,9 @@
 
 <p align="center"><a href="README.md">Bahasa Indonesia</a> · <b>English</b></p>
 
-DeckPad turns your phone into a button deck, mouse, keyboard, webcam and second screen for Mac and Windows. Phone and computer talk directly over your home Wi-Fi or a USB cable. No account, ads or tracking.
+DeckPad turns your phone into a button deck, mouse, keyboard, webcam and second screen for Mac and Windows. Phone and computer talk directly over your home Wi-Fi or a USB cable. Free, with no account, ads or tracking.
+
+**[Try it on the web first](https://deckpad-silk.vercel.app/)** (in Indonesian): press the buttons right in your browser, with sample data and nothing to install.
 
 ## Download
 

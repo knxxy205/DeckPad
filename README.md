@@ -8,7 +8,9 @@
 
 <p align="center"><b>Bahasa Indonesia</b> · <a href="README.en.md">English</a></p>
 
-DeckPad mengubah HP jadi deck tombol, mouse, keyboard, webcam, dan layar kedua buat Mac dan Windows. HP dan komputer ngobrol langsung lewat Wi-Fi rumah atau kabel USB. Nggak ada akun, iklan, atau pelacak.
+DeckPad mengubah HP jadi deck tombol, mouse, keyboard, webcam, dan layar kedua buat Mac dan Windows. HP dan komputer ngobrol langsung lewat Wi-Fi rumah atau kabel USB. Gratis, tanpa akun, iklan, atau pelacak.
+
+**[Coba dulu di web](https://deckpad-silk.vercel.app/)**: pencet tombolnya langsung di browser, pakai data contoh, tanpa pasang apa-apa.
 
 ## Download
 
