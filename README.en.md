@@ -70,7 +70,7 @@ Watching agents is off until you turn it on.
 ### Webcam and files
 
 - **Webcam:** your phone's camera at up to 1080p in Zoom, Discord, OBS or a browser.
-- **Files:** drop files on DeckPad, up to 4 GB each, sent directly without the internet. The receiver is always asked first.
+- **Files:** drop files on DeckPad, up to 4 GB each, sent directly without the internet. The receiver is asked first, unless **Save files without asking** is on at that computer (off by default).
 
 The app speaks Indonesian and English, and one computer can remember up to five devices.
 

@@ -7,7 +7,7 @@ Singkatnya: DeckPad nggak punya akun, nggak punya server sendiri, nggak ada ikla
 - Gambar layar, kamera HP, sentuhan, ketikan, clipboard, dan file yang lo kirim jalan langsung antarperangkat yang sudah dipasangkan. Di jaringan, semuanya memakai TLS 1.3. Lewat kabel USB, datanya jalan di kabel itu.
 - Kunci pasangan disimpan di Keychain (Mac, iPhone), Credential Manager (Windows), atau penyimpanan aman Android. Hapus perangkat di **Home** untuk mencabut aksesnya.
 - Clipboard mati dari awal. Kalau lo nyalakan, HP yang sudah dipasangkan bisa membaca teks yang disalin. Isi yang ditandai rahasia oleh password manager dilewati.
-- File selalu nunggu persetujuan penerima. Lokasinya di Downloads pada komputer, Downloads/DeckPad pada Android 10 ke atas, folder unduhan aplikasi pada Android lama, atau Files → On My iPhone → DeckPad pada iPhone. Daftar file dan pratinjaunya tetap di perangkat penerima. File hanya dibuka atas permintaan lo.
+- File nunggu persetujuan penerima. Di komputer ada pilihan **Simpan file tanpa nanya dulu** (mati dari awal): kalau dinyalakan, file dari perangkat yang sudah dipasangkan langsung disimpan. Lokasinya di Downloads pada komputer, Downloads/DeckPad pada Android 10 ke atas, folder unduhan aplikasi pada Android lama, atau Files → On My iPhone → DeckPad pada iPhone. Daftar file dan pratinjaunya tetap di perangkat penerima. File hanya dibuka atas permintaan lo.
 
 ## Yang keluar ke internet
 

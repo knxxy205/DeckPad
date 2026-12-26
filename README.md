@@ -70,7 +70,7 @@ Pemantauannya mati sampai lo nyalain sendiri.
 ### Webcam dan kirim file
 
 - **Webcam:** kamera HP sampai 1080p di Zoom, Discord, OBS, atau browser.
-- **Kirim file:** seret file ke DeckPad, sampai 4 GB per file, langsung tanpa internet. Penerima selalu ditanya dulu.
+- **Kirim file:** seret file ke DeckPad, sampai 4 GB per file, langsung tanpa internet. Penerima ditanya dulu, kecuali di komputer itu **Simpan file tanpa nanya dulu** dinyalakan (mati dari awal).
 
 Aplikasinya tersedia dalam bahasa Indonesia dan Inggris, dan satu komputer bisa menyimpan sampai lima perangkat.
 
