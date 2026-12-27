@@ -1,4 +1,4 @@
-<p align="center"><img src="images/hero-en.png" alt="DeckPad on a Mac, with the Deck and Agents pages on a phone"></p>
+<p align="center"><img src="images/demo-en.gif" width="800" alt="DeckPad demo: press a button on the phone and the computer reacts, then allow a coding agent from the phone"></p>
 
 <p align="center">
 <a href="../../releases/latest"><img alt="Latest version" src="https://img.shields.io/badge/version-0.4.0-FF684D"></a>
@@ -8,9 +8,15 @@
 
 <p align="center"><a href="README.md">Bahasa Indonesia</a> · <b>English</b></p>
 
+<p align="center">
+<a href="https://deckpad-silk.vercel.app/?lang=en"><b>Try it in your browser</b></a> · <a href="#download"><b>Download</b></a> · <a href="https://github.com/knxxy205/DeckPad"><b>Star on GitHub</b></a>
+</p>
+
+**Got an idle phone? Make it the remote for your computer.** When your coding agent asks for permission, answer from your phone.
+
 DeckPad turns your phone into a button deck, mouse, keyboard, webcam and second screen for Mac and Windows. Phone and computer talk directly over your home Wi-Fi or a USB cable. Free, with no account, ads or tracking.
 
-**[Try it on the web first](https://deckpad-silk.vercel.app/)** (in Indonesian): press the buttons right in your browser, with sample data and nothing to install.
+**[Try it on the web first](https://deckpad-silk.vercel.app/?lang=en)**: press the buttons right in your browser, with sample data and nothing to install.
 
 ## Download
 
@@ -137,6 +143,10 @@ DeckPad looks for new versions on this page. Mac, Windows and Android can update
 **Why are an agent's limits empty?** Not every agent provides them. They appear once the agent is signed in and has been used.
 
 **Something is wrong.** Open **Settings → About → Beta report** on the computer, copy it, and [open an issue](../../issues/new/choose). Leave out PINs, QR codes and private screenshots.
+
+## Like DeckPad?
+
+Star this repo so more people can find it. Got an idea or found a bug? [Tell me here](../../issues/new/choose).
 
 ## License
 

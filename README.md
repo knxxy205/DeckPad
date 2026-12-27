@@ -1,4 +1,4 @@
-<p align="center"><img src="images/hero-id.png" alt="DeckPad di Mac, dengan halaman Deck dan Agent di HP"></p>
+<p align="center"><img src="images/demo-id.gif" width="800" alt="Demo DeckPad: pencet tombol di HP, komputer langsung bereaksi, lalu mengizinkan agent coding dari HP"></p>
 
 <p align="center">
 <a href="../../releases/latest"><img alt="Versi terbaru" src="https://img.shields.io/badge/versi-0.4.0-FF684D"></a>
@@ -7,6 +7,12 @@
 </p>
 
 <p align="center"><b>Bahasa Indonesia</b> · <a href="README.en.md">English</a></p>
+
+<p align="center">
+<a href="https://deckpad-silk.vercel.app/"><b>Coba di browser</b></a> · <a href="#download"><b>Download</b></a> · <a href="https://github.com/knxxy205/DeckPad"><b>Kasih star</b></a>
+</p>
+
+**HP lo nganggur? Jadiin remote buat komputer.** Agent coding minta izin? Jawab dari HP.
 
 DeckPad mengubah HP jadi deck tombol, mouse, keyboard, webcam, dan layar kedua buat Mac dan Windows. HP dan komputer ngobrol langsung lewat Wi-Fi rumah atau kabel USB. Gratis, tanpa akun, iklan, atau pelacak.
 
@@ -137,6 +143,10 @@ Rinciannya, termasuk apa aja yang keluar ke internet, ada di [PRIVACY.md](PRIVAC
 **Limit agent kok kosong?** Nggak semua agent menyediakannya. Limit muncul setelah agent itu login dan pernah dipakai.
 
 **Ada masalah.** Buka **Pengaturan → Tentang → Laporan beta** di komputer, salin isinya, lalu [buat laporan](../../issues/new/choose). Jangan sertakan PIN, kode QR, atau tangkapan layar pribadi.
+
+## Suka DeckPad?
+
+Kasih star di repo ini biar lebih banyak orang yang nemu. Punya ide atau nemu bug? [Tulis di sini](../../issues/new/choose).
 
 ## Lisensi
 
