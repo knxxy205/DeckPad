@@ -150,6 +150,8 @@ Rinciannya, termasuk apa aja yang keluar ke internet, ada di [PRIVACY.md](PRIVAC
 
 Kasih star di repo ini biar lebih banyak orang yang nemu. Punya ide atau nemu bug? [Tulis di sini](../../issues/new/choose).
 
+DeckPad gratis, tanpa akun, dan tanpa iklan. Kalau DeckPad ngebantu kerjaan atau presentasi lo, lo bisa dukung pengembangannya seikhlasnya lewat [Saweria](https://saweria.co/Deckpad). Dukungan lo dipakai buat biaya tanda tangan installer dan waktu buat fitur baru.
+
 ## Lisensi
 
 DeckPad gratis dipasang dan dipakai, buat pribadi maupun kerja, tapi **bukan open source**. Bagikan lewat link ke halaman ini, jangan unggah ulang atau jual installernya. Teks lengkapnya di [LICENSE.md](LICENSE.md), dan lisensi komponen pihak lain di [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
