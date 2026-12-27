@@ -18,6 +18,8 @@ DeckPad turns your phone into a button deck, mouse, keyboard, webcam and second 
 
 **[Try it on the web first](https://deckpad-silk.vercel.app/?lang=en)**: press the buttons right in your browser, with sample data and nothing to install.
 
+<p align="center"><img src="images/hero-en.png" alt="DeckPad on a Mac, with the Deck and Agents pages on a phone"></p>
+
 ## Download
 
 | Device | File | Needs |

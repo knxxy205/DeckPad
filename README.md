@@ -18,6 +18,8 @@ DeckPad mengubah HP jadi deck tombol, mouse, keyboard, webcam, dan layar kedua b
 
 **[Coba dulu di web](https://deckpad-silk.vercel.app/)**: pencet tombolnya langsung di browser, pakai data contoh, tanpa pasang apa-apa.
 
+<p align="center"><img src="images/hero-id.png" alt="DeckPad di Mac, dengan halaman Deck dan Agent di HP"></p>
+
 ## Download
 
 | Perangkat | File | Butuh |
